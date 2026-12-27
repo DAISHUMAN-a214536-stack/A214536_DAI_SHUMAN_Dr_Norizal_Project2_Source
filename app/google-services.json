@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "429885228683",
+    "project_id": "zerowastebridge-project2",
+    "storage_bucket": "zerowastebridge-project2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:429885228683:android:e90b12b390049c8414b68e",
+        "android_client_info": {
+          "package_name": "com.example.a214536_daishuman_drnorizal_project1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZj4jHjSTwaJRlsOPnLpII4ZArslWeVmM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
